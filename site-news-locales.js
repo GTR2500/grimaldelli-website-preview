@@ -1,5 +1,10 @@
 window.GRIMALDELLI_NEWS_LOCALES = {
   "en": {
+    "visionari2026": {
+      "type": "Recognition",
+      "title": "Grimaldelli honoured at Visionari d’Impresa 2026",
+      "summary": "Grimaldelli is among the companies honoured at the third edition of Visionari d’Impresa. The national award, at the Teatro Manzoni, recognises the development of the Salvirola company, built on its people’s expertise, innovation and sustainable solutions for livestock farming, industry and energy."
+    },
     "impresa": {
       "type": "Interview",
       "title": "A century of enterprise, looking to the future",
@@ -57,6 +62,11 @@ window.GRIMALDELLI_NEWS_LOCALES = {
     }
   },
   "fr": {
+    "visionari2026": {
+      "type": "Distinction",
+      "title": "Grimaldelli récompensée au prix Visionari d’Impresa 2026",
+      "summary": "Grimaldelli figure parmi les entreprises récompensées lors de la troisième édition de Visionari d’Impresa. Cette distinction nationale, au Teatro Manzoni, salue le développement de l’entreprise de Salvirola, fondé sur les compétences de ses équipes, l’innovation et les solutions durables pour l’élevage, l’industrie et l’énergie."
+    },
     "impresa": {
       "type": "Entretien",
       "title": "Un siècle d'entreprise tourné vers l'avenir",
@@ -114,6 +124,11 @@ window.GRIMALDELLI_NEWS_LOCALES = {
     }
   },
   "de": {
+    "visionari2026": {
+      "type": "Auszeichnung",
+      "title": "Grimaldelli bei Visionari d’Impresa 2026 ausgezeichnet",
+      "summary": "Grimaldelli zählt zu den ausgezeichneten Unternehmen der dritten Ausgabe von Visionari d’Impresa. Die nationale Auszeichnung im Teatro Manzoni würdigt die Entwicklung des Unternehmens aus Salvirola, die auf dem Fachwissen seiner Mitarbeitenden, Innovation und nachhaltigen Lösungen für Tierhaltung, Industrie und Energie beruht."
+    },
     "impresa": {
       "type": "Interview",
       "title": "Ein Jahrhundert Unternehmen mit Blick in die Zukunft",
