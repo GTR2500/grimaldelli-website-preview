@@ -143,28 +143,27 @@ window.GrimaldelliI18N={render:function renderLocalized(lang,path,C){
         <h3>${e(t.explore)}</h3>
         ${t.nav.map((label,n)=>`<a href="#/${navPaths[n]}">${e(label)}</a>`).join("")}
       </nav>
+      <nav class="footer-navigation footer-documents" aria-label="${e(t.documents)}">
+        <h3>${e(t.documents)}</h3>
+        <div class="footer-document-links">
+          <a href="area-legale${prefix}.html">${e(t.legal)}</a>
+          <a href="privacy-sito${prefix}.html">${e(t.privacy)}</a>
+          <a href="privacy-cookie${prefix}.html">${e(t.cookies)}</a>
+        </div>
+      </nav>
       <div class="footer-contact">
         <h3>${e(t.contact)}</h3>
         <a href="tel:+39037372435">+39 0373 72435</a>
         <a href="mailto:info@glcgrimaldelli.com">info@glcgrimaldelli.com</a>
         <a href="mailto:grimaldelli@posta.insiemebusiness.it">grimaldelli@posta.insiemebusiness.it (PEC)</a>
         <address>Strada Provinciale 20<br>26010 Salvirola (CR), Italia</address>
+        <div class="footer-corporate">
+          <strong>Grimaldelli S.r.l.</strong>
+          <span><b>P. IVA / ${e(t.register)}</b> 01190000198</span>
+          <span><b>${e(t.rea)}</b> 0149980</span>
+          <span><b>${e(t.sdi)}</b> W7YVJK9</span>
+        </div>
       </div>
-    </div>
-    <nav class="footer-documents" aria-label="${e(t.documents)}">
-      <h3>${e(t.documents)}</h3>
-      <div class="footer-document-links">
-        <a href="area-legale${prefix}.html"><span>${e(t.legal)}</span><span class="footer-doc-arrow" aria-hidden="true">&#8599;</span></a>
-        <a href="privacy-sito${prefix}.html"><span>${e(t.privacy)}</span><span class="footer-doc-arrow" aria-hidden="true">&#8599;</span></a>
-        <a href="privacy-cookie${prefix}.html"><span>${e(t.cookies)}</span><span class="footer-doc-arrow" aria-hidden="true">&#8599;</span></a>
-      </div>
-    </nav>
-    <div class="footer-corporate">
-      <strong>Grimaldelli S.r.l.</strong>
-      <span><b>P. IVA</b> 01190000198</span>
-      <span><b>${e(t.rea)}</b> 0149980</span>
-      <span><b>${e(t.sdi)}</b> W7YVJK9</span>
-      <span><b>${e(t.register)}</b> 01190000198</span>
     </div>
     <div class="footer-social-row"><span class="social-caption">${e(t.follow)}</span><div class="social-links">${socialLinks()}</div></div>
     <div class="footer-line"><span>&copy; 2026 Grimaldelli S.r.l. · ${e(t.rights)}</span></div>
