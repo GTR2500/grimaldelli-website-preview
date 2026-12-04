@@ -594,30 +594,44 @@ outline:2px solid #ea7228;outline-offset:2px}
  .p10-mkt-solution-custom a{width:100%}
 }
 
-/* P10: intermediate editorial bands lead the eye down; reserve solid near-black for the footer. */
+/* P10: light editorial bands, with a restrained sage gradient at the lower edge. */
 .p10-mkt-custom-feature,
 .solutions-section,
 .social-gallery-section {
-  background: linear-gradient(180deg, #466354 0%, #354e41 48%, #25372e 100%);
+  background: linear-gradient(180deg, #faf9f5 0%, #f5f3ed 48%, #e0e7dc 78%, #a9bdad 100%);
+  color: #203229;
 }
 .p10-mkt-custom-feature .p10-mkt-custom-kicker,
 .p10-mkt-custom-feature .p10-mkt-custom-values small {
-  color: #ffd1aa;
+  color: #70320f;
 }
 .p10-mkt-custom-feature .p10-mkt-custom-copy h2 em,
 .solutions-section .section-top .accent,
 .social-gallery-section .section-top .accent {
-  color: #ffc596;
+  color: #9e4819;
 }
+.p10-mkt-custom-feature .p10-mkt-custom-copy > p,
 .solutions-section .section-top .section-lead,
 .solutions-section .footnote,
 .social-gallery-section .section-top p,
 .social-gallery-section .social-gallery-bottom p {
-  color: #e7eee6;
+  color: #35483a;
 }
-.p10-mkt-custom-feature .p10-mkt-custom-values li {
-  border-color: rgba(231, 238, 230, .32);
+.solutions-section .section-top .eyebrow.on-dark,
+.social-gallery-section .section-top .eyebrow.on-dark {
+  color: #203229;
+}
+.solutions-section .solution-card {
+  color: #fff;
+}
+.p10-mkt-custom-feature .p10-mkt-custom-values li,
+.social-gallery-section .social-gallery-bottom {
+  border-color: rgba(32, 50, 41, .25);
 }
 .social-gallery-section .social-links.compact .social-pill {
-  border-color: rgba(231, 238, 230, .62);
+  color: #203229 !important;
+  border-color: rgba(32, 50, 41, .48);
+}
+.social-gallery-section .social-links.compact .social-pill:hover {
+  color: #141817 !important;
 }
