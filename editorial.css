@@ -593,3 +593,31 @@ outline:2px solid #ea7228;outline-offset:2px}
  .p10-mkt-solution-custom{padding:19px}
  .p10-mkt-solution-custom a{width:100%}
 }
+
+/* P10: intermediate editorial bands lead the eye down; reserve solid near-black for the footer. */
+.p10-mkt-custom-feature,
+.solutions-section,
+.social-gallery-section {
+  background: linear-gradient(180deg, #466354 0%, #354e41 48%, #25372e 100%);
+}
+.p10-mkt-custom-feature .p10-mkt-custom-kicker,
+.p10-mkt-custom-feature .p10-mkt-custom-values small {
+  color: #ffd1aa;
+}
+.p10-mkt-custom-feature .p10-mkt-custom-copy h2 em,
+.solutions-section .section-top .accent,
+.social-gallery-section .section-top .accent {
+  color: #ffc596;
+}
+.solutions-section .section-top .section-lead,
+.solutions-section .footnote,
+.social-gallery-section .section-top p,
+.social-gallery-section .social-gallery-bottom p {
+  color: #e7eee6;
+}
+.p10-mkt-custom-feature .p10-mkt-custom-values li {
+  border-color: rgba(231, 238, 230, .32);
+}
+.social-gallery-section .social-links.compact .social-pill {
+  border-color: rgba(231, 238, 230, .62);
+}
