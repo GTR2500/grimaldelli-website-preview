@@ -593,7 +593,7 @@ outline:2px solid #ea7228;outline-offset:2px}
 .p10-mkt-custom-feature,
 .solutions-section,
 .social-gallery-section {
-  background: linear-gradient(180deg, #faf9f5 0%, #f5f3ed 48%, #f6eae0 78%, #eed2bd 100%);
+  background: linear-gradient(90deg, #faf9f5 0%, rgba(250,249,245,0) 38%, rgba(250,249,245,0) 62%, #faf9f5 100%), linear-gradient(180deg, #faf9f5 0%, #f5f3ed 48%, #f6eae0 78%, #eed2bd 100%);
   color: #203229;
 }
 .p10-mkt-custom-feature .p10-mkt-custom-kicker,
