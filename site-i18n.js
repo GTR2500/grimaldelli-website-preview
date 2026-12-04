@@ -161,7 +161,7 @@ window.GrimaldelliI18N={render:function renderLocalized(lang,path,C){
           <strong>Grimaldelli S.r.l.</strong>
           <span><b>P. IVA / ${e(t.register)}</b> 01190000198</span>
           <span><b>${e(t.rea)}</b> 0149980</span>
-          <span><b>${e(t.sdi)}</b> W7YVJK9</span>
+          <span><b>${e(t.sdi)}</b> VI83O83</span>
         </div>
       </div>
     </div>
