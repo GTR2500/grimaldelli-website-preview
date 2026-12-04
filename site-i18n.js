@@ -124,10 +124,10 @@ window.GrimaldelliI18N={render:function renderLocalized(lang,path,C){
   const e=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const prefix=lang==="it"?"":"-"+lang;
   const locales={
-    it:{cta:"REALIZZIAMO INSIEME",headline:'Un progetto<br><span class="serif accent">da immaginare?</span>',contact:"Contattaci",brand:"Carpenteria metallica, attrezzature zootecniche e lavorazioni per il settore energetico.",explore:"Esplora",nav:["Azienda","Soluzioni","Prodotti","Realizzazioni","Dicono di noi","Lavora con noi"],documents:"Documenti e trasparenza",legal:"Area legale e certificazioni",privacy:"Privacy Policy",cookies:"Cookie Policy",rea:"Numero REA",sdi:"Codice SDI",register:"Registro Imprese di Cremona n.",follow:"SEGUICI",rights:"Tutti i diritti riservati"},
-    en:{cta:L?.common.footerTop,headline:L?.common.footerTitle,contact:L?.nav[6],brand:L?.home.lead,explore:L?.common.more,nav:[L?.nav[1],L?.nav[2],L?.nav[3],L?.nav[4],L?.nav[5],L?.nav[7]],documents:"Legal documents",legal:L?.common.cert,privacy:L?.common.privacy,cookies:L?.common.cookies,rea:L?.common.rea,sdi:L?.common.sdi,register:L?.common.register,follow:L?.common.follow,rights:L?.common.rights},
-    fr:{cta:L?.common.footerTop,headline:L?.common.footerTitle,contact:L?.nav[6],brand:L?.home.lead,explore:L?.common.more,nav:[L?.nav[1],L?.nav[2],L?.nav[3],L?.nav[4],L?.nav[5],L?.nav[7]],documents:"Documents et transparence",legal:L?.common.cert,privacy:L?.common.privacy,cookies:L?.common.cookies,rea:L?.common.rea,sdi:L?.common.sdi,register:L?.common.register,follow:L?.common.follow,rights:L?.common.rights},
-    de:{cta:L?.common.footerTop,headline:L?.common.footerTitle,contact:L?.nav[6],brand:L?.home.lead,explore:L?.common.more,nav:[L?.nav[1],L?.nav[2],L?.nav[3],L?.nav[4],L?.nav[5],L?.nav[7]],documents:"Dokumente und Transparenz",legal:L?.common.cert,privacy:L?.common.privacy,cookies:L?.common.cookies,rea:L?.common.rea,sdi:L?.common.sdi,register:L?.common.register,follow:L?.common.follow,rights:L?.common.rights}
+    it:{cta:"REALIZZIAMO INSIEME",headline:'Un progetto<br><span class="serif accent">da immaginare?</span>',contact:"Contattaci",brand:"Carpenteria metallica, attrezzature zootecniche e lavorazioni per il settore energetico.",explore:"Esplora",nav:["Azienda","Soluzioni","Prodotti","Realizzazioni","Dicono di noi","Lavora con noi"],documents:"Documenti e trasparenza",legal:"Area legale",certifications:"Certificazioni",corporate:"Dati societari",phone:"Tel.",email:"Email",vat:"P. IVA",privacy:"Privacy Policy",cookies:"Cookie Policy",rea:"Numero REA",sdi:"Codice SDI",register:"Registro Imprese di Cremona n.",follow:"SEGUICI",rights:"Tutti i diritti riservati"},
+    en:{cta:L?.common.footerTop,headline:L?.common.footerTitle,contact:L?.nav[6],brand:L?.home.lead,explore:L?.common.more,nav:[L?.nav[1],L?.nav[2],L?.nav[3],L?.nav[4],L?.nav[5],L?.nav[7]],documents:"Legal documents",legal:"Legal information",certifications:"Certifications",corporate:"Company details",phone:"Tel.",email:"Email",vat:"VAT No.",privacy:L?.common.privacy,cookies:L?.common.cookies,rea:L?.common.rea,sdi:L?.common.sdi,register:L?.common.register,follow:L?.common.follow,rights:L?.common.rights},
+    fr:{cta:L?.common.footerTop,headline:L?.common.footerTitle,contact:L?.nav[6],brand:L?.home.lead,explore:L?.common.more,nav:[L?.nav[1],L?.nav[2],L?.nav[3],L?.nav[4],L?.nav[5],L?.nav[7]],documents:"Documents et transparence",legal:"Informations légales",certifications:"Certifications",corporate:"Informations sociétaires",phone:"Tél.",email:"E-mail",vat:"N° TVA",privacy:L?.common.privacy,cookies:L?.common.cookies,rea:L?.common.rea,sdi:L?.common.sdi,register:L?.common.register,follow:L?.common.follow,rights:L?.common.rights},
+    de:{cta:L?.common.footerTop,headline:L?.common.footerTitle,contact:L?.nav[6],brand:L?.home.lead,explore:L?.common.more,nav:[L?.nav[1],L?.nav[2],L?.nav[3],L?.nav[4],L?.nav[5],L?.nav[7]],documents:"Dokumente und Transparenz",legal:"Rechtliche Informationen",certifications:"Zertifizierungen",corporate:"Unternehmensdaten",phone:"Tel.",email:"E-Mail",vat:"USt-IdNr.",privacy:L?.common.privacy,cookies:L?.common.cookies,rea:L?.common.rea,sdi:L?.common.sdi,register:L?.common.register,follow:L?.common.follow,rights:L?.common.rights}
   };
   const t=locales[lang]||locales.it;
   const navPaths=["azienda","soluzioni","prodotti","realizzazioni","dicono-di-noi","lavora-con-noi"];
@@ -136,7 +136,7 @@ window.GrimaldelliI18N={render:function renderLocalized(lang,path,C){
     <div class="footer-top"><div>${eyebrow(t.cta,true)}<h2>${t.headline}</h2></div>${action(t.contact,"#/contatti","button-ghost")}</div>
     <div class="footer-main-grid">
       <div class="footer-brand">
-        <a href="#/" class="footer-logo-panel">${photo("assets/grimaldelli-logo-originale.png","Grimaldelli")}</a>
+        <a href="#/" class="footer-logo-panel"><img src="assets/grimaldelli-logo-trasparente.png" alt="Grimaldelli" width="398" height="86" loading="lazy" decoding="async"></a>
         <p>${e(t.brand)}</p>
       </div>
       <nav class="footer-navigation" aria-label="${e(t.explore)}">
@@ -147,21 +147,29 @@ window.GrimaldelliI18N={render:function renderLocalized(lang,path,C){
         <h3>${e(t.documents)}</h3>
         <div class="footer-document-links">
           <a href="area-legale${prefix}.html">${e(t.legal)}</a>
+          <a href="certificazioni${prefix}.html">${e(t.certifications)}</a>
           <a href="privacy-sito${prefix}.html">${e(t.privacy)}</a>
           <a href="privacy-cookie${prefix}.html">${e(t.cookies)}</a>
         </div>
       </nav>
       <div class="footer-contact">
         <h3>${e(t.contact)}</h3>
-        <a href="tel:+39037372435">+39 0373 72435</a>
-        <a href="mailto:info@glcgrimaldelli.com">info@glcgrimaldelli.com</a>
-        <a href="mailto:grimaldelli@posta.insiemebusiness.it">grimaldelli@posta.insiemebusiness.it (PEC)</a>
-        <address>Strada Provinciale 20<br>26010 Salvirola (CR), Italia</address>
-        <div class="footer-corporate">
+        <div class="footer-contact-identity">
           <strong>Grimaldelli S.r.l.</strong>
-          <span><b>P. IVA / ${e(t.register)}</b> 01190000198</span>
-          <span><b>${e(t.rea)}</b> 0149980</span>
-          <span><b>${e(t.sdi)}</b> VI83O83</span>
+          <address>Strada Provinciale 20<br>26010 Salvirola (CR), Italia</address>
+        </div>
+        <dl class="footer-contact-details">
+          <div><dt>${e(t.phone)}</dt><dd><a href="tel:+39037372435">+39 0373 72435</a></dd></div>
+          <div><dt>${e(t.email)}</dt><dd><a href="mailto:info@glcgrimaldelli.com">info@glcgrimaldelli.com</a></dd></div>
+          <div><dt>PEC</dt><dd><a href="mailto:grimaldelli@posta.insiemebusiness.it">grimaldelli@posta.insiemebusiness.it</a></dd></div>
+        </dl>
+        <div class="footer-corporate">
+          <h4>${e(t.corporate)}</h4>
+          <dl class="footer-corporate-details">
+            <div><dt>${e(t.vat)} / ${e(t.register)}</dt><dd>01190000198</dd></div>
+            <div><dt>${e(t.rea)}</dt><dd>0149980</dd></div>
+            <div><dt>${e(t.sdi)}</dt><dd>VI83O83</dd></div>
+          </dl>
         </div>
       </div>
     </div>
