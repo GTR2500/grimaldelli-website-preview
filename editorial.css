@@ -589,11 +589,11 @@ outline:2px solid #ea7228;outline-offset:2px}
  .p10-mkt-solution-custom a{width:100%}
 }
 
-/* P10: light editorial bands, with a restrained sage gradient at the lower edge. */
+/* P10: light editorial bands, with a restrained orange gradient at the lower edge. */
 .p10-mkt-custom-feature,
 .solutions-section,
 .social-gallery-section {
-  background: linear-gradient(180deg, #faf9f5 0%, #f5f3ed 48%, #e0e7dc 78%, #a9bdad 100%);
+  background: linear-gradient(180deg, #faf9f5 0%, #f5f3ed 48%, #f7e4d6 78%, #efb78f 100%);
   color: #203229;
 }
 .p10-mkt-custom-feature .p10-mkt-custom-kicker,
