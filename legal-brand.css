@@ -1,0 +1,36 @@
+/* P10: original transparent logo, adapted to the dark legal header.
+   The split at 93/398 lies in the empty gap between emblem and wordmark. */
+header .legal-top-logo {
+  display:block;
+  position:relative;
+  flex:0 1 auto;
+  width:clamp(190px, 20vw, 230px);
+  max-width:65vw;
+  line-height:0;
+  background:transparent;
+  padding:0;
+  border:0;
+  box-shadow:none;
+}
+header .legal-top-logo img {
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto;
+  margin:0;
+  background:transparent;
+}
+header .legal-top-logo .legal-logo-emblem {
+  clip-path:inset(0 76.633166% 0 0);
+}
+header .legal-top-logo .legal-logo-wordmark {
+  position:absolute;
+  inset:0;
+  clip-path:inset(0 0 0 23.366834%);
+  filter:brightness(0) invert(1);
+  pointer-events:none;
+}
+@media print {
+  header .legal-top-logo .legal-logo-emblem {clip-path:none}
+  header .legal-top-logo .legal-logo-wordmark {display:none}
+}
