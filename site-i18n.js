@@ -146,10 +146,10 @@ window.GrimaldelliI18N={render:function renderLocalized(lang,path,C){
       <nav class="footer-navigation footer-documents" aria-label="${e(t.documents)}">
         <h3>${e(t.documents)}</h3>
         <div class="footer-document-links">
-          <a href="area-legale${prefix}.html">${e(t.legal)}</a>
-          <a href="certificazioni${prefix}.html">${e(t.certifications)}</a>
-          <a href="privacy-sito${prefix}.html">${e(t.privacy)}</a>
-          <a href="privacy-cookie${prefix}.html">${e(t.cookies)}</a>
+          <a href="area-legale${prefix}.html?v=p10-logo-legale-dark-20261204">${e(t.legal)}</a>
+          <a href="certificazioni${prefix}.html?v=p10-logo-legale-dark-20261204">${e(t.certifications)}</a>
+          <a href="privacy-sito${prefix}.html?v=p10-logo-legale-dark-20261204">${e(t.privacy)}</a>
+          <a href="privacy-cookie${prefix}.html?v=p10-logo-legale-dark-20261204">${e(t.cookies)}</a>
         </div>
       </nav>
       <div class="footer-contact">
