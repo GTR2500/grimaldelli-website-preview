@@ -359,7 +359,7 @@ outline:2px solid #ea7228;outline-offset:2px}
 
 /* P10 continuous clickable sector marquee with verified first-party project totals */
 .p10-marquee{height:90px;padding:0;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:flex-start}
-.p10-marquee .p10-marquee-track{display:flex;align-items:center;gap:0;width:max-content;min-width:0;flex-shrink:0;white-space:nowrap;animation:p10-marquee-scroll 42s linear infinite}
+.p10-marquee .p10-marquee-track{display:flex;align-items:center;gap:0;width:max-content;min-width:0;flex-shrink:0;white-space:nowrap;animation:p10-marquee-scroll var(--p10-loop-duration,16s) linear infinite}
 .p10-marquee-sequence{display:flex;gap:0;align-items:center;flex:0 0 auto;min-width:max-content}
 .p10-marquee-link{display:inline-flex;align-items:center;gap:15px;padding:17px 24px;min-height:72px;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent;transition:background .15s,color .15s}
 .p10-marquee-link:hover{color:#b9551f;background:rgba(235,118,41,.08);border-bottom-color:var(--orange)}
@@ -369,7 +369,7 @@ outline:2px solid #ea7228;outline-offset:2px}
 .p10-marquee-count strong{font-size:19px;font-weight:800;letter-spacing:-.03em;color:var(--orange)}
 .p10-marquee-chevron{font-size:17px;color:var(--orange);opacity:.85}
 .p10-marquee-plus{display:flex;align-items:center;justify-content:center;color:var(--orange);font-size:22px;font-weight:500;padding:0 14px}
-@keyframes p10-marquee-scroll{to{transform:translate3d(-50%,0,0)}}
+@keyframes p10-marquee-scroll{to{transform:translate3d(var(--p10-loop-distance,-50%),0,0)}}
 .p10-marquee:hover .p10-marquee-track,.p10-marquee:focus-within .p10-marquee-track{animation-play-state:paused}
 @media(max-width:700px){
 .p10-marquee{height:76px}
@@ -486,7 +486,7 @@ outline:2px solid #ea7228;outline-offset:2px}
 
 /* P10 2026-11-13 – source-backed marketing enhancement; responsive across languages. */
 .p10-mkt-proof-strip{background:#fffdfa;border-bottom:1px solid #dadbd4;color:#1d2c25}
-.p10-mkt-proof-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-top:20px;padding-bottom:20px}
+.p10-mkt-proof-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding-top:20px;padding-bottom:20px}
 .p10-mkt-proof{display:flex;align-items:center;gap:17px;padding:5px 20px 5px 0;min-width:0}
 .p10-mkt-proof+.p10-mkt-proof{border-left:1px solid #d8dcd4;padding-left:26px}
 .p10-mkt-proof strong{color:#b75e2c;font-size:clamp(21px,2vw,29px);line-height:1;font-weight:680;white-space:nowrap}

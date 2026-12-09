@@ -37,7 +37,7 @@ const server=http.createServer((req,res)=>{
      return info;
     }
     await load('/');
-    assert.equal(await page.locator('.p10-mkt-proof').count(),3,lang+width+' Home trust strip');
+    assert.equal(await page.locator('.p10-mkt-proof').count(),2,lang+width+' Home trust strip');
     assert.ok((await page.locator('.hero-salvirola .hero-bottom p').innerText()).length>95,lang+width+' Home value proposition too short');
 
     assert.equal(await page.locator('.p10-mkt-custom-feature').count(),1,lang+width+' bespoke Home story missing');

@@ -10,7 +10,7 @@ const sectors=["strutture","zootecnia","biogas","fotovoltaico"];
 const C={
  it:{
   home:"Strutture metalliche e attrezzature per allevamento, industria ed energia. Molte soluzioni nascono su misura, con qualità esecutiva e cura dei dettagli.",
-  proof:[["1921","Una storia industriale che continua"],["4","Aree di specializzazione"],["Sul campo","Fotografie e interventi documentati"]],
+  proof:[["1921","Una storia industriale che continua"],["4","Aree di specializzazione"]],
   specTitle:"Caratteristiche riportate nella scheda ufficiale",specNote:"Caratteristiche descritte nella documentazione Grimaldelli. Per configurazione, varianti e disponibilità è possibile richiedere una valutazione dedicata.",source:"Consulta la fonte tecnica originale",
   archiveTitle:"Valutare la soluzione",archiveText:"Le fotografie mostrano la famiglia di prodotti. Per dimensioni, configurazioni e lavorazioni su misura, raccontaci la tua esigenza.",
   requirements:["Applicazione e tipologia di impianto","Dimensioni o quantità richieste","Località del progetto e tempi indicativi"],
@@ -29,7 +29,7 @@ const C={
  },
  en:{
   home:"Steelwork and livestock equipment for agriculture, industry and energy. Many solutions are made to requirements, with skilled workmanship and care in every detail.",
-  proof:[["1921","A lasting industrial history"],["4","Fields of expertise"],["On site","Documented work and photographs"]],
+  proof:[["1921","A lasting industrial history"],["4","Fields of expertise"]],
   specTitle:"Features listed in the official product information",specNote:"These specifications come from the company's published information. Configuration and availability must be checked when enquiring.",source:"View the original product information",
   archiveTitle:"Assess the right solution",archiveText:"The photographs show this product family. Tell us about your application to discuss dimensions, configurations and custom work.",
   requirements:["Application and type of facility","Required dimensions or quantity","Project location and indicative timeline"],
@@ -47,7 +47,7 @@ const C={
  },
  fr:{
   home:"Structures métalliques et équipements d'élevage pour l'agriculture, l'industrie et l'énergie. De nombreuses solutions sont sur mesure, avec qualité d'exécution et soin du détail.",
-  proof:[["1921","Une histoire industrielle"],["4","Domaines d'expertise"],["Sur le terrain","Travaux et photos documentés"]],
+  proof:[["1921","Une histoire industrielle"],["4","Domaines d'expertise"]],
   specTitle:"Caractéristiques publiées dans la fiche officielle",specNote:"Ces indications proviennent de la documentation publiée par l'entreprise. La configuration et la disponibilité doivent être confirmées.",source:"Consulter la fiche produit originale",
   archiveTitle:"Évaluer la solution",archiveText:"Les photographies présentent cette famille de produits. Décrivez votre besoin pour étudier les dimensions, configurations et adaptations sur mesure.",
   requirements:["Application et type d'installation","Dimensions ou quantités demandées","Localisation et calendrier envisagé"],
@@ -65,7 +65,7 @@ const C={
  },
  de:{
   home:"Stahlbau und Stalleinrichtungen für Landwirtschaft, Industrie und Energie. Viele Lösungen entstehen nach Maß, mit hoher Ausführungsqualität und Liebe zum Detail.",
-  proof:[["1921","Industrielle Geschichte"],["4","Kompetenzbereiche"],["Vor Ort","Dokumentierte Arbeiten und Fotos"]],
+  proof:[["1921","Industrielle Geschichte"],["4","Kompetenzbereiche"]],
   specTitle:"Angaben aus der offiziellen Produktbeschreibung",specNote:"Die Angaben stammen aus den veröffentlichten Informationen des Unternehmens. Ausführung und Verfügbarkeit sind anzufragen.",source:"Originale Produktinformation ansehen",
   archiveTitle:"Die passende Lösung prüfen",archiveText:"Die Fotos zeigen diese Produktfamilie. Beschreiben Sie Ihre Anforderungen für Maße, Ausführungen und individuelle Anpassungen.",
   requirements:["Anwendungsfall und Anlagentyp","Gewünschte Maße oder Menge","Projektort und ungefährer Zeitplan"],

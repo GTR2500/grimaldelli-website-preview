@@ -32,7 +32,7 @@ for(const token of ['p10-mkt-custom-feature','p10-mkt-catalog-note','p10-mkt-pro
  assert.ok(js.includes(token),'Missing tailored-manufacturing feature '+token);
 }
 assert.ok(css.includes('P10_CUSTOM_FABRICATION_POSITIONING'),'Missing bespoke visual system');
-assert.ok(html.includes('p10-su-misura-20261113'),'Stale cache version for bespoke messaging');
+assert.ok(html.includes('p10-home-20261209'),'Stale cache version for bespoke messaging');
 assert.ok(!/EBITDA|500k|500\.000/i.test(js),'Internal financial metrics may not be published or committed in site copy');
 const energy=read('site-energy.js');
 const translations=read('site-company-parity.js');
