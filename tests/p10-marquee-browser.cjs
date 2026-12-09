@@ -15,7 +15,7 @@ const server=http.createServer((req,res)=>{
  const results=[],errors=[];
  try{
  for(const lang of ["it","en","fr","de"]){
-  for(const width of [390,1440]){
+  for(const width of [390,1440,2560]){
    const context=await browser.newContext({viewport:{width,height:900},reducedMotion:"no-preference",serviceWorkers:"block"});
    const page=await context.newPage();
    page.on("pageerror",e=>errors.push(String(e)));
@@ -34,7 +34,8 @@ const server=http.createServer((req,res)=>{
      viewport:window.innerWidth,overflow:document.documentElement.scrollWidth
     };
    });
-   assert.equal(qa.duplicates,2);
+   assert.ok(qa.duplicates>=Math.ceil(width/qa.widths[0])+1);
+   assert.ok(qa.widths.reduce((a,b)=>a+b,0)-qa.widths[0]>=width-1);
    assert.ok(qa.identical,lang+" duplicate segment mismatch");
    assert.ok(Math.abs(qa.widths[0]-qa.widths[1])<1,lang+" broken seamless loop");
    assert.equal(qa.links.length,4);

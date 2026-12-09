@@ -37,6 +37,19 @@ function mount(locale,app){
  if(!node)return false;
  const lang=languages[locale]?locale:"it";
  node.outerHTML=markup(lang);
+ const nav=app.querySelector(".p10-marquee"),track=nav.querySelector(".p10-marquee-track"),first=track.firstElementChild;
+ const fit=()=>{
+  const width=first.getBoundingClientRect().width;
+  if(!width)return;
+  const count=Math.max(2,Math.ceil(nav.clientWidth/width)+1);
+  while(track.children.length<count)track.appendChild(track.children[1].cloneNode(true));
+  while(track.children.length>count)track.lastElementChild.remove();
+  track.style.setProperty("--p10-loop-distance",(-width)+"px");
+  track.style.setProperty("--p10-loop-duration",(width/85)+"s");
+ };
+ fit();
+ if(typeof ResizeObserver!=="undefined"){const observer=new ResizeObserver(()=>{if(!nav.isConnected){observer.disconnect();return;}fit();});observer.observe(nav);observer.observe(first);}
+ if(document.fonts)document.fonts.ready.then(()=>{if(nav.isConnected)fit();});
  return true;
 }
 window.GrimaldelliMarquee={mount,markup,sectors,languages};
